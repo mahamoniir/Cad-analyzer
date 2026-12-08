@@ -2,3 +2,8 @@
 deploy/*.deb
 deploy/*.rpm
 deploy/*.AppImage
+*.zip
+zips/*.zip
+*.cpython-314.pyc
+*.pyc
+__pycache__
