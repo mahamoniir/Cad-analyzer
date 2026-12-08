@@ -44,6 +44,12 @@ app = Flask(__name__)
 register_cad_routes(app)
 
 
+# newly added 2024-06-05: allow the CAD Analyzer to be run as a standalone Flask app
+from convert_endpoint import bp as convert_bp
+app.register_blueprint(convert_bp)
+# register the blueprint for the /convert endpoint
+
+
 @app.route("/")
 def index():
     """Serves templates/cad_analyzer.html same-origin, so the page's
