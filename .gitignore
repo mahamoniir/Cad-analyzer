@@ -1,9 +1,20 @@
+# # Don't commit the ODA installer — the Dockerfile downloads it at build time
+# deploy/*.deb
+# deploy/*.rpm
+# deploy/*.AppImage
+# *.zip
+# zips/*.zip
+# *.cpython-314.pyc
+# *.pyc
+# __pycache__
+# =======
 # Don't commit the ODA installer — the Dockerfile downloads it at build time
 deploy/*.deb
 deploy/*.rpm
 deploy/*.AppImage
+*/__pycache__
+*/__pycache__/*
+__pycache__
+__pycache__/*
 *.zip
 zips/*.zip
-*.cpython-314.pyc
-*.pyc
-__pycache__
